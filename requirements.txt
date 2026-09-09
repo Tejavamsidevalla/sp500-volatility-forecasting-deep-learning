@@ -1,0 +1,12 @@
+tensorflow
+torch
+transformers
+yfinance
+arch
+shap
+lime
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
